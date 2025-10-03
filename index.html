@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager with Progress Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="header">Task Manager with Progress Tracker</h1>
+
+        <input type="text" id="reminder-text" class="input" placeholder="Enter Task">
+        <select id="priority" class="input">
+            <option value="low">Low Priority</option>
+            <option value="medium">Medium Priority</option>
+            <option value="high">High Priority</option>
+        </select>
+
+        <button class="button" id="start-listening">Voice Assistant</button>
+        <button class="button hide" id="stop-listening">Stop Listening</button>
+        <button class="button" id="add-reminder">Add Task</button>
+
+        <div class="category-buttons">
+            <button class="button category" id="show-all">All</button>
+            <button class="button category" id="show-pending">Pending</button>
+            <button class="button category" id="show-completed">Completed</button>
+        </div>
+
+        <ul id="reminders" class="reminders"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
